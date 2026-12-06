@@ -11,3 +11,7 @@ Cinq volumes de cours et d'exercices corrigés pour la première année de bache
 Lecture en ligne : voir le site GitHub Pages de ce dépôt. PDF dans le dossier `pdf/`.
 
 Rédigé avec l'aide d'une intelligence artificielle ; chaque corrigé a été recalculé indépendamment. Pour signaler une erreur, ouvrez une *issue*.
+
+## Licence
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) : vous pouvez copier, diffuser et adapter ces manuels, y compris à des fins commerciales, à condition de citer « Manuels BA1 pharmacie en accès libre » avec le lien https://pokcaj.github.io/manuels-ba1-pharmacie/ et d'indiquer si des modifications ont été faites. Texte complet : fichier `LICENSE`.
